@@ -98,3 +98,8 @@ Encerramento
 Pressione ESC para sair.
 
 Feche a janela para finalizar a captura.
+
+----------
+
+Video explicando funcionamento: 
+https://drive.google.com/file/d/16t3j5J8ps7l_HaAvcCKfjh4xKlVbX5lu/view?usp=sharing
